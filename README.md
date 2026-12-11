@@ -12,7 +12,7 @@
   * `[Alumno 3 - Rol: Monserrat Lemus Ramirez]`
 * **Grupo y Turno:** `[ 5º Semestre - Grupo F]`
 * **Profesor(a):** `[Dunia Luna Martinez]`
-* **Enlace al Repositorio en GitHub:** `[https://github.com/Angela-rivera18/prevencion_bullying.gitI]`
+* **Enlace al Repositorio en GitHub:** `[https://github.com/Angela-rivera18/prevencion_bullying.git]`
 * **Enlace al Sitio Web Publicado:** `[https://rivera-angela.infinityfreeapp.com/]`
 
 ---
