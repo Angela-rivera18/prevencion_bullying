@@ -1,9 +1,6 @@
 # 📘 Plantilla de Documentación Técnica (README.md)
 > **Materia:** Implementación de Aplicaciones Web  
 > **Semana 14:** Documentación Técnica, Estructura y Proceso de Despliegue  
-> **Instrucciones:** Sustituye los textos entre corchetes `[COMPLETAR AQUÍ]` con la información específica de tu sitio web.
-
----
 
 ## 📌 1. Información General del Proyecto
 
@@ -16,7 +13,7 @@
 * **Grupo y Turno:** `[ 5º Semestre - Grupo F]`
 * **Profesor(a):** `[Dunia Luna Martinez]`
 * **Enlace al Repositorio en GitHub:** `[https://github.com/Angela-rivera18/prevencion_bullying.gitI]`
-* **Enlace al Sitio Web Publicado:** `[Insertar enlace del hosting de producción]`
+* **Enlace al Sitio Web Publicado:** `[https://rivera-angela.infinityfreeapp.com/]`
 
 ---
 
